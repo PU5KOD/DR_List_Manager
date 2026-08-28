@@ -442,7 +442,7 @@ The current version (**5.1**) is displayed in the application header on every st
 
 ## License
 
-This project is released under the **MIT License**. See [`LICENSE`](LICENSE) for details.
+Released under the **The Unlicense** License. See [`LICENSE`](LICENSE) for details.
 
 ---
 
